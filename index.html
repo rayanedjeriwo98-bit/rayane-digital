@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayane Digital Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="logo">Rayane Digital</h1>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="accueil" class="hero">
+    <h2 class="reveal">Nous créons vos logos, CV et sites web professionnels</h2>
+    <a href="#contact" class="btn reveal">Commander maintenant</a>
+</section>
+
+<section id="services" class="services">
+    <div class="card reveal">
+        <h3>Création de Logo</h3>
+        <p>Design moderne et unique pour votre marque.</p>
+    </div>
+
+    <div class="card reveal">
+        <h3>CV Professionnel</h3>
+        <p>Un CV qui attire l’attention des recruteurs.</p>
+    </div>
+
+    <div class="card reveal">
+        <h3>Site Web</h3>
+        <p>Site rapide, responsive et professionnel.</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="reveal">Passez votre commande</h2>
+
+    <form id="orderForm" class="reveal">
+        <input type="text" id="name" placeholder="Votre nom" required>
+        
+        <select id="service" required>
+            <option value="">Choisissez un service</option>
+            <option value="Logo">Création de Logo</option>
+            <option value="CV">CV Professionnel</option>
+            <option value="Site Web">Site Web</option>
+        </select>
+
+        <textarea id="details" placeholder="Décrivez votre besoin..." required></textarea>
+
+        <button type="submit">Envoyer sur WhatsApp</button>
+    </form>
+</section>
+
+<!-- Bouton WhatsApp flottant -->
+<a href="https://wa.me/22969394965" 
+   class="whatsapp-float" 
+   target="_blank">
+   💬
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
